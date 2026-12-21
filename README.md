@@ -1,3 +1,4 @@
+![sumaiora banner](banner.png)
 Hello, I'm Sumaiya! 👋
 
 🎓 Computer Science & Technology Student
